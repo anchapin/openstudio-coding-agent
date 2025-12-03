@@ -1,0 +1,7 @@
+{
+  "dependencies": ".",
+  "graphs": {
+    "openstudio_agent": "./app/main.py:OpenStudioAgent"
+  },
+  "env": ".env"
+}

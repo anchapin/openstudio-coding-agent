@@ -1,0 +1,15 @@
+[project]
+name = "openstudio-coding-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11.13"
+dependencies = [
+    "langchain>=1.1.0",
+    "langgraph>=1.0.4",
+    "langwatch-scenario>=0.7.14",
+    "langwatch>=0.7.1",
+    "pytest>=9.0.1",
+    "python-dotenv>=1.2.1",
+    "langchain-openai>=1.1.0",
+]

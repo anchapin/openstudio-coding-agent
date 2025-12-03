@@ -1,0 +1,10 @@
+{
+  "lockfileVersion": 1,
+  "prompts": {
+    "openstudio-support": {
+      "version": 1,
+      "versionId": "prompt_version__FOzZFjHU56w63rKMZRv7",
+      "materialized": "prompts/openstudio-support.prompt.yaml"
+    }
+  }
+}

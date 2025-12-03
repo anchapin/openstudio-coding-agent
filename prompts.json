@@ -1,0 +1,5 @@
+{
+  "prompts": {
+    "openstudio-support": "file:prompts/openstudio-support.prompt.yaml"
+  }
+}
